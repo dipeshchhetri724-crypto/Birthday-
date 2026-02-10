@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+    overflow-x:hidden;
+}
+
+/* MUSIC CONTROL */
+.music-control{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:white;
+    border-radius:50%;
+    width:50px;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    z-index:1000;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Great Vibes', cursive;
+    font-size:4.5rem;
+    animation: fadeIn 2s ease;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:1.2rem;
+    animation: slideUp 2s ease;
+}
+
+.btn{
+    margin-top:30px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#ff4d6d;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn:hover{
+    background:#ff4d6d;
+    color:white;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+/* MESSAGE */
+.message{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* PHOTOS */
+.photos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-top:40px;
+}
+.photo{
+    height:250px;
+    background:linear-gradient(135deg,#ffb6c1,#ffdde1);
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:1.1rem;
+    transition:0.4s;
+    width: 300px;
+}
+.photo:hover{
+    transform:scale(1.05);
+}
+
+/* VIDEOS */
+.videos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+video{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* FLOWERS */
+.flower{
+    position:absolute;
+    top:-50px;
+    font-size:24px;
+    animation: fall linear infinite;
+}
+
+/* FOOTER */
+footer{
+    background:#ff4d6d;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes slideUp{
+    from{transform:translateY(40px);opacity:0;}
+    to{transform:translateY(0);opacity:1;}
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="ii.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-control" onclick="toggleMusic()">🎵</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Happy Birthday 🎉</h1>
+    <p>A day made beautiful because of you 💖</p>
+    <button class="btn" onclick="scrollToMessage()">Your Surprise 🎁</button>
+</div>
+
+<!-- MESSAGE -->
+<section id="message">
+    <div class="message">
+        <h2>💌 A Special Message</h2>
+        <p>
+            Some people don’t just enter your life—they become a part of your soul. You were that person for me. Loving you changed me in ways I can never undo, and honestly, I wouldn’t want to. Even now, your name still lives quietly in my heart, carrying memories I never learned how to let go of.
+            I loved you in silence, in hope, in ways that asked for nothing in return. And even if I couldn’t stay, even if life pulled us apart, my heart never stopped wishing you happiness—real happiness, the kind that stays.
+            On your birthday, I just want you to know this: you were, and always will be, the one I loved the most. Some loves don’t fade—they just learn how to hurt quietly.
+            Once again Happy Birthday Ishu ❤️.
+        </p>
+    </div>
+</section>
+
+<!-- PHOTOS -->
+<section>
+    <h2>📸 Memories of the one my heart chose as its origin.</h2>
+    <div class="photos">
+        <div class="photo"><img src="ic.jpg" class="photo">  </div>
+        <div class="photo"><img src=" iz.jpg" class="photo"></div>
+        <div class="photo"><img src="ix.jpg" class="photo"></div>
+        <div class="photo"><img src="il.jpg" class="photo"></div>
+        <div class ="photo"><img src="ik.jpg" class="photo"></div>
+        <div class="photo"><img src="ij.jpg" class="photo"></div>
+</section></div>
+
+<!-- VIDEOS -->
+<section>
+    <h2>🎥 Special Moments</h2>
+    <div class="videos">
+        <video controls>
+            <source src="lol.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="lol1.mp4" type="video/mp4">
+        </video>
+        <video controls>
+          <source src="lol2.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    Made with ❤️ on your birthday
+</footer>
+
+<!-- SCRIPTS -->
+<script>
+const music = document.getElementById("bgMusic");
+let playing = false;
+
+function toggleMusic(){
+    if(!playing){
+        music.play();
+        playing = true;
+    }else{
+        music.pause();
+        playing = false;
+    }
+}
+
+function createFlower(){
+    const flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML = "🌸";
+    flower.style.left = Math.random()*100 + "vw";
+    flower.style.animationDuration = (Math.random()*3 + 3) + "s";
+    document.body.appendChild(flower);
+    setTimeout(()=>flower.remove(),6000);
+}
+setInterval(createFlower,400);
+
+function scrollToMessage(){
+    document.getElementById("message").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>ml>
